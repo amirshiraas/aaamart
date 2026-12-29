@@ -7,7 +7,7 @@ const cover: Record<CategorySlug, string> = {
   'kitchen-tools': 'AM-025',
   'cleaning-bath': 'AM-001',
   'home-fixes': 'AM-017',
-  'car-outdoor': 'AM-007',
+  'car-outdoor': 'AM-015',
   'family-pets': 'AM-020',
 }
 

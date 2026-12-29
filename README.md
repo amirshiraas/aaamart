@@ -15,7 +15,7 @@ The AAA Mart online shop: React + Vite, with Netlify Functions and a Postgres da
 | To change | Edit |
 | --- | --- |
 | Products and prices | `src/features/catalog/data/products.ts` |
-| Product photos | Save as `src/assets/products/<CODE>.jpg`, e.g. `AM-001.jpg` (square works best) |
+| Product photos | Save as `src/assets/products/<CODE>.webp` (or `.jpg`, `.png`), e.g. `AM-001.webp` (square works best) |
 | Discounts, delivery fee, social links | `src/shared/config/store.ts` |
 | Bank details | `BANK_DETAILS` on Netlify |
 

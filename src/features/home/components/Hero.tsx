@@ -1,6 +1,7 @@
 import { Link } from 'react-router'
 import { useAuth } from '@/features/auth/AuthContext'
-import { ProductArt } from '@/features/catalog/components/ProductArt'
+import { ProductImage } from '@/features/catalog/components/ProductImage'
+import { findProduct } from '@/features/catalog/data/products'
 import { store } from '@/shared/config/store'
 
 export function Hero() {
@@ -26,10 +27,8 @@ export function Hero() {
           </div>
         </div>
         <div aria-hidden className="mx-auto hidden w-full max-w-md grid-cols-2 gap-4 md:grid">
-          {['AM-002', 'AM-019', 'AM-012', 'AM-028'].map((code, i) => (
-            <div key={code} className={`aspect-square rounded-3xl ${i % 3 === 0 ? 'bg-marigold-soft' : 'bg-white'}`}>
-              <ProductArt code={code} />
-            </div>
+          {['AM-002', 'AM-020', 'AM-012', 'AM-025'].map((code) => (
+            <ProductImage key={code} product={findProduct(code)!} />
           ))}
         </div>
       </div>
